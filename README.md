@@ -4,7 +4,7 @@
 
 Independent research portfolio | Harjot Kaur
 
-> **Release status: full benchmark executed in Google Colab by Harjot Kaur on 22 December 2026.** The original exported results are included. A separate post-run audit verified file hashes, splits, acquisitions, final prediction metrics and summary calculations; the models were not independently re-fitted.
+> **Release status: The full benchmark was executed in Google Colab. Complete results, figures, validation checks and reproducibility scripts are included in this repository.** The original exported results are included. A separate post-run audit verified file hashes, splits, acquisitions, final prediction metrics and summary calculations; the models were not independently re-fitted.
 
 ## Research question
 
