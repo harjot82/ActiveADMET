@@ -1,0 +1,19 @@
+{
+  "source_rows": 5326,
+  "invalid_smiles": 0,
+  "duplicate_rows_merged": 0,
+  "unique_structures": 5326,
+  "labels": {
+    "LogD": 5039,
+    "KSOL": 5128,
+    "HLM CLint": 3759,
+    "Caco-2 Permeability Papp A>B": 2157
+  },
+  "previous_audit_expected": {
+    "LogD": 5039,
+    "KSOL": 5128,
+    "HLM CLint": 3759,
+    "Caco-2 Permeability Papp A>B": 2157
+  },
+  "matches_previous_counts": true
+}

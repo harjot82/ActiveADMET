@@ -1,0 +1,5 @@
+endpoint,pool_labels,test_labels,pool_scaffolds,test_scaffolds,shared_scaffolds
+LogD,4007,1032,1802,443,0
+KSOL,4023,1105,1825,456,0
+HLM CLint,2928,831,1380,339,0
+Caco-2 Permeability Papp A>B,1668,489,823,213,0

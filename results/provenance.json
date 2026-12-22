@@ -1,0 +1,48 @@
+{
+  "dataset": "openadmet/openadmet-expansionrx-challenge-data",
+  "revision": "6b898ccc43d10d25b230fb09e22a6e30c30022b5",
+  "license": "CC BY 4.0",
+  "python": "3.13.18",
+  "packages": {
+    "rdkit": "2026.9.3",
+    "numpy": "2.4.6",
+    "pandas": "2.2.3",
+    "scikit-learn": "1.6.1",
+    "scipy": "1.16.3",
+    "matplotlib": "3.10.0",
+    "datasets": "5.0.1"
+  },
+  "config": {
+    "initial": 50,
+    "batch": 25,
+    "budget": 500,
+    "seeds": [
+      17,
+      42,
+      73,
+      101,
+      149
+    ],
+    "split_seed": 2026,
+    "n_trees": 64,
+    "n_jobs": 2,
+    "radius": 2,
+    "fp_bits": 1024,
+    "hybrid_uncertainty_weight": 0.5
+  },
+  "endpoints": [
+    "LogD",
+    "KSOL",
+    "HLM CLint",
+    "Caco-2 Permeability Papp A>B"
+  ],
+  "model_fits": 1520,
+  "checks": [
+    "No scaffold/structure overlap",
+    "No test acquisitions",
+    "Unique acquired labels",
+    "Paired initial sets",
+    "Equal budgets",
+    "Expected round count"
+  ]
+}

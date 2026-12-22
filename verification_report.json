@@ -1,0 +1,23 @@
+{
+  "status": "PASS",
+  "scope": "Post-run audit of submitted Colab files; no model refit or source-data redownload.",
+  "sha256_files_verified": 24,
+  "structures": 5326,
+  "pool_structures": 4171,
+  "test_structures": 1155,
+  "overlapping_structures": 0,
+  "overlapping_scaffolds": 0,
+  "test_molecules_acquired": 0,
+  "campaigns": 80,
+  "learning_curve_rows": 1520,
+  "acquisition_rows": 40000,
+  "final_prediction_rows": 69140,
+  "checks": [
+    "Exact per-campaign budgets and round counts",
+    "Paired initial molecule sets and initial MAE",
+    "Endpoint-specific acquired and test IDs",
+    "Consistent exported observed labels",
+    "Recomputed final MAE, RMSE, R2 and Spearman for every campaign",
+    "Recomputed AULC, paired efficiency and summary statistics"
+  ]
+}

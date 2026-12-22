@@ -1,0 +1,3 @@
+SYNTHETIC SOFTWARE TEST ONLY — not experimental research evidence.
+Two unit/integration tests passed, including the oracle and all four acquisition strategies.
+24 synthetic model fits exercised the runner, export and plots. Real OpenADMET and RDKit integration not executed locally; remote download blocked and RDKit unavailable.
